@@ -1,0 +1,34 @@
+[22-Jan-2024 21:40:03 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:40:03 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 613
+[22-Jan-2024 21:40:03 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:40:03 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 33
+[22-Jan-2024 21:43:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 34
+[22-Jan-2024 21:43:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:43:23 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 613
+[22-Jan-2024 21:43:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:43:43 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 613
+[22-Jan-2024 21:43:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:46 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:43:46 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 613
+[22-Jan-2024 21:43:46 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:43:46 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:44:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:44:43 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 614
+[22-Jan-2024 21:44:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:44:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:44:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 33
+[22-Jan-2024 21:44:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 34
+[22-Jan-2024 21:45:02 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:45:02 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 614
+[22-Jan-2024 21:45:02 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:45:02 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:45:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/system/header.php on line 16
+[22-Jan-2024 21:45:20 Asia/Ho_Chi_Minh] PHP Warning:  Use of undefined constant admin - assumed 'admin' (this will throw an Error in a future version of PHP) in /home/wanlightvn/public_html/system/header.php on line 614
+[22-Jan-2024 21:45:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: cardMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:45:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: momoMonney in /home/wanlightvn/public_html/Pages/Profile.php on line 17
+[22-Jan-2024 21:50:50 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 33
+[22-Jan-2024 21:50:50 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: desciption in /home/wanlightvn/public_html/Pages/Login.php on line 34
